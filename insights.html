@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>Insights</title>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="app-shell">
+
+  <!-- ✅ Sidebar -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">⚡</div>
+      <div class="logo-text">
+        <h2>Startify AI</h2>
+        <p>Your Action Companion</p>
+      </div>
+    </div>
+
+    <div class="nav-menu">
+      <a href="index.html" class="nav-btn">🏠 Home</a>
+      <a href="daily.html" class="nav-btn">📅 Daily Flow</a>
+      <a href="planner.html" class="nav-btn">🧠 Task Planner</a>
+      <a href="focus.html" class="nav-btn">🎯 Focus Room</a>
+      <a href="insights.html" class="nav-btn active">📊 Insights</a>
+    </div>
+
+    <div class="hackathon-card">
+      <h3>Hackathon Mode</h3>
+      <p>No more overthinking - just start.</p>
+    </div>
+
+  </aside>
+
+  <!-- ✅ Main -->
+  <main class="main-content">
+
+    <!-- Header -->
+    <div class="page-header">
+      <h1>📊 Insights Dashboard</h1>
+      <span class="status">Overview</span>
+    </div>
+
+    <!-- ✅ TOP CARDS -->
+    <div class="cards">
+
+      <div class="card glass-card">
+        <h3>✅ Completed</h3>
+        <div class="circle">
+            <span id="completedCircle">0%</span>
+        </div>
+      </div>
+
+      <div class="card glass-card">
+        <h3>🔥 Focus</h3>
+        <div class="circle">
+            <span id="focusCircle">0%</span>
+        </div>
+      </div>
+
+      <div class="card glass-card">
+        <h3>⚡ Consistency</h3>
+        <div class="circle">
+            <span id="consistencyCircle">0%</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ✅ BAR GRAPH -->
+    <div class="plan-card glass-card">
+      <h2>📈 Weekly Performance</h2>
+
+      <div class="bar"><div id="monBar"></div></div>
+      <p>Monday</p>
+      
+      <div class="bar"><div id="tueBar"></div></div>
+      <p>Tuesday</p>
+      
+      <div class="bar"><div id="wedBar"></div></div>
+      <p>Wednesday</p>
+      
+      <div class="bar"><div id="thuBar"></div></div>
+      <p>Thursday</p>
+      
+      <div class="bar"><div id="friBar"></div></div>
+      <p>Friday</p>
+
+      <!-- <div class="bar"><div id="satBar"></div></div>
+      <p>Saturday</p>
+
+      <div class="bar"><div id="sunBar"></div></div>
+      <p>Sunday</p> -->
+
+      <!-- <div class="bar big-bar"><span style="width:90%"></span></div>
+      <p>Monday</p>
+
+      <div class="bar big-bar"><span style="width:60%"></span></div>
+      <p>Tuesday</p>
+
+      <div class="bar big-bar"><span style="width:75%"></span></div>
+      <p>Wednesday</p>
+
+      <div class="bar big-bar"><span style="width:50%"></span></div>
+      <p>Thursday</p>
+
+      <div class="bar big-bar"><span style="width:85%"></span></div>
+      <p>Friday</p> -->
+
+    </div>
+
+    <!-- ✅ SMALL CARDS -->
+    <!-- <div class="cards">
+
+      <div class="card glass-card">
+        <h3>📅 Tasks</h3>
+        <h2>24</h2>
+      </div>
+
+      <div class="card glass-card">
+        <h3>🎯 Goals</h3>
+        <h2>8</h2>
+      </div>
+
+      <div class="card glass-card">
+        <h3>⏱ Focus Time</h3>
+        <h2>5h</h2>
+      </div>
+
+    </div> -->
+
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

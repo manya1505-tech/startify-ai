@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>Focus Room</title>
+</head>
+
+<body>
+
+<div class="background"></div>
+
+<div class="app-shell">
+
+  <!-- ✅ Sidebar -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">⚡</div>
+      <div class="logo-text">
+        <h2>Startify AI</h2>
+        <p>Your Action Companion</p>
+      </div>
+    </div>
+
+    <div class="nav-menu">
+      <a href="index.html" class="nav-btn">🏠 Home</a>
+      <a href="daily.html" class="nav-btn">📅 Daily Flow</a>
+      <a href="planner.html" class="nav-btn">🧠 Task Planner</a>
+      <a href="focus.html" class="nav-btn active">🎯 Focus Room</a>
+      <a href="insights.html" class="nav-btn">📊 Insights</a>
+    </div>
+
+    <div class="hackathon-card">
+      <h3>Hackathon Mode</h3>
+      <p>No more overthinking - just start.</p>
+    </div>
+
+  </aside>
+
+  <!-- ✅ Main -->
+  <main class="main-content">
+
+    <!-- TOP -->
+    <div class="page-header">
+      <h1>🎯 Focus Zone</h1>
+      <span class="status">LIVE</span>
+    </div>
+
+    <!-- ✅ Circle Dashboard -->
+    <div class="cards">
+
+      <!-- Timer Circle -->
+       <!-- <div class="timer-circle"> -->
+      <div class="card glass-card">
+        <h3>⏱ Timer</h3>
+        <div class="circle big-circle timer-circle">
+            <span id="timer">05:00</span>
+          <!-- <span>05:00</span> -->
+        </div>
+
+        <div class="button-row">
+            <button class="success-btn" onclick="startTimer()">▶ Start</button>
+            <button class="warning-btn" onclick="clearInterval(timerInterval)">⏸ Pause</button>
+          <!-- <button class="success-btn">▶ Start</button>
+          <button class="warning-btn">⏸ Pause</button> -->
+        </div>
+      </div>
+      <!-- </div> -->
+
+      <!-- Focus Score -->
+       <!-- <div class="focus-circle"> -->
+      <div class="card glass-card">
+        <h3>🔥 Focus Score</h3>
+        <!-- <div class="circle"> -->
+            <div class="circle focus-circle">
+                <span class="focus-score-text">0%</span>
+        </div>
+      </div>
+      <!-- </div> -->
+
+      <!-- Streak -->
+       <!-- <div class="streak-circle"> -->
+      <div class="card glass-card">
+        <h3>⚡ Streak</h3>
+        <!-- <div class="circle"> -->
+            <div class="circle streak-circle">
+                <span class="streak-text">5</span>
+        </div>
+        <p style="text-align:center;">Days 🔥</p>
+      </div>
+      <!-- </div> -->
+
+    </div>
+
+    <!-- ✅ Bars -->
+    <div class="plan-card glass-card">
+      <h2>📊 Focus Analytics</h2>
+
+      <div class="bar">
+        <div id="deepWorkBar"></div>
+    </div>
+    <p>Deep Work</p>
+
+    <div class="bar">
+        <div id="distractionBar"></div>
+    </div>
+    <p>Distraction Control</p>
+
+    <div class="bar">
+        <div id="energyBar"></div>
+    </div>
+    <p>Energy Level</p>
+
+      <!-- <div id="deepWorkBar"></div>
+      <div id="distractionBar"></div>
+      <div id="energyBar"></div> -->
+      <!-- <div class="bar"><span style="width:80%"></span></div>
+      <p>Deep Work</p>
+
+      <div class="bar"><span style="width:60%"></span></div>
+      <p>Distraction Control</p>
+
+      <div class="bar"><span style="width:70%"></span></div>
+      <p>Energy Level</p> -->
+
+    </div>
+
+    <!-- ✅ Current Task -->
+    <div class="plan-card glass-card">
+      <h2>📌 Current Focus</h2>
+
+      <div class="current-focus-text"></div>
+      <!-- <div class="step-item">✍️ Write introduction paragraph</div> -->
+
+      <button class="success-btn done-btn" onclick="markDone()">✅ Done</button>
+    </div>
+
+    <div id="rewardBox" class="reward-badge">
+  <div class="badge-icon">🏆</div>
+  <div>
+    <h3>Focus Master</h3>
+    <p>You completed 5 Day Streak 🔥</p>
+    <!-- <p>7 Day Streak Unlocked 🔥</p> -->
+  </div>
+</div>
+    <!-- <div id="rewardBox" class="reward-box"><div id="rewardBox" class Unlocked! 🔥></div> -->
+
+  
+  <!-- <p>You completed 7 Day Streak 🔥</p> -->
+ <!-- </div>  -->
+
+  </main>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>Daily Flow</title>
+</head>
+
+<body>
+<body class="daily-page"></body>
+<div class="background"></div>
+
+<div class="app-shell">
+
+  <!-- ✅ Sidebar -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">⚡</div>
+
+      <div class="logo-text">
+        <h2>Startify AI</h2>
+        <p>Your Action Companion</p>
+      </div>
+    </div>
+
+    <div class="nav-menu">
+      <a href="index.html" class="nav-btn">🏠 Home</a>
+      <a href="daily.html" class="nav-btn active">📅 Daily Flow</a>
+      <a href="planner.html" class="nav-btn">🧠 Task Planner</a>
+      <a href="focus.html" class="nav-btn">🎯 Focus Room</a>
+      <a href="insights.html" class="nav-btn">📊 Insights</a>
+    </div>
+
+    <div class="hackathon-card">
+      <h3>Hackathon Mode</h3>
+      <p>No more overthinking - just start.</p>
+    </div>
+
+  </aside>
+
+  <!-- ✅ Main -->
+  <main class="main-content">
+
+    <div class="pill">⚡ Daily Flow Mode</div>
+
+    <!-- Header -->
+    <div class="page-header">
+      <div>
+        <h1>📅 Today’s Flow</h1>
+        <p>Stay organized. Complete your essential tasks.</p>
+      </div>
+
+      <span class="status">In Progress</span>
+    </div>
+
+    <!-- ✅ Progress Bar -->
+     <div class="top-progress-bar"><div></div>
+    </div>
+     <div class="progress-bar">
+  <div class="stat-bar"></div>
+
+      <!-- <div id="progressFill" style="width:40%;"></div> -->
+    </div> 
+
+    <!-- ✅ Stats Section -->
+    <div class="plan-grid">
+
+      <!-- Circle -->
+      <div class="plan-card glass-card">
+        <h2>🎯 Daily Progress</h2>
+
+        <div class="circle">
+          <span class="progress-text">0%</span>
+        </div>
+
+        <p style="margin-top:15px; color:#aeb7d8;">
+          Tasks completed today
+        </p>
+      </div>
+
+      <!-- Bars -->
+       <!-- <div class="progress-bar"><div class="stat-bar"></div></div>  Focus -->
+<!-- <div class="progress-bar"><div class="stat-bar"></div></div>  Task -->
+<!-- <div class="progress-bar"><div class="stat-bar"></div></div> Consistency   -->
+       <div class="plan-card glass-card"> 
+       <!-- <div class="progress-bar"><div class="stat-bar"></div></div>  -->
+        <h2>📊 Productivity Stats</h2>
+
+        <!-- <div class="bar"><span style="width:70%"></span></div> -->
+         <div class="progress-bar"><div class="stat-bar"></div></div>
+        <p>Focus Level</p>
+
+        <!-- <div class="bar"><span style="width:50%"></span></div> -->
+        <div class="progress-bar"><div class="stat-bar"></div></div>
+        <p>Task Completion</p>
+
+        <!-- <div class="bar"><span style="width:80%"></span></div> -->
+        <div class="progress-bar"><div class="stat-bar"></div></div>
+        <p>Consistency</p>
+      </div>
+
+    </div>
+ <div class="plan-card glass-card tasks-card"> 
+<div class="task-grid">
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()">📚 Finish assignments
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 🔢 Revise math formulas
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 💻 Practice coding
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 💧 Drink water
+  </div>
+
+  <!-- ✅ NEW ADD -->
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 🧘 10 min focus session
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 📅 Plan tomorrow
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 💡 Test Preparation 
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"onchange="updateAllProgress()"> 🍃 Relaxing time 
+  </div>
+</div>
+<!-- ✅ Task List -->
+    <!-- <div class="plan-card glass-card">
+
+      <h2>✅ Today's Tasks</h2>
+      <div class="task-grid">
+
+  <div class="step-item">
+    <input type="checkbox"> Finish science assignment
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Revise math formulas
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Practice coding
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Drink water
+  </div> -->
+
+<!-- </div> -->
+<div id="toast">✅ Day Completed Successfully!</div>
+<button class="start-btn" onclick="completeDay()">
+  ✓ Mark Day Complete
+</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+      <!-- <div class="task-list">
+        
+
+  <div class="step-item">
+    <input type="checkbox"> Finish science assignment
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Revise math formulas
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Practice coding
+  </div>
+
+  <div class="step-item">
+    <input type="checkbox"> Drink water
+  </div>
+  <button class="start-btn" onclick="completeDay()"> ✓ Mark Day Complete </button>
+</div>
+</main>
+</div> -->
+
+      

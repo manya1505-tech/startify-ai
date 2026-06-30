@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css">
+  <title>Planner</title>
+</head>
+
+<body>
+<body class="planner-page"></body>
+<div class="background"></div>
+
+<div class="app-shell">
+
+  <!-- ✅ Sidebar -->
+  <aside class="sidebar">
+
+    <div class="brand">
+      <div class="brand-icon">⚡</div>
+
+      <div class="logo-text">
+        <h2>Startify AI</h2>
+        <p>Your Action Companion</p>
+      </div>
+    </div>
+
+    
+  <div class="nav-menu">
+    <a href="index.html" class="nav-btn">🏠 Home</a>
+    <a href="daily.html" class="nav-btn">📅 Daily Flow</a>
+    <a href="planner.html" class="nav-btn active">🧠 Task Planner</a>
+    <a href="focus.html" class="nav-btn">🎯 Focus Room</a>
+    <a href="insights.html" class="nav-btn">📊 Insights</a>
+  </div>
+
+    <!-- <div class="nav-menu">
+      <button class="nav-btn">🏠 Home</button>
+      <button class="nav-btn">📅 Daily Flow</button>
+      <button class="nav-btn active">🧠 Task Planner</button>
+      <button class="nav-btn">🎯 Focus Room</button>
+      <button class="nav-btn">📊 Insights</button>
+    </div> -->
+
+    <div class="hackathon-card">
+      <h3>Hackathon Mode</h3>
+      <p>No more overthinking - just start.</p>
+    </div>
+
+  </aside>
+
+  <!-- ✅ Main -->
+  <main class="main-content">
+
+    <div class="pill">⚡ Smart Planning Mode</div>
+
+    <div class="page-header">
+      <div>
+        <h1>🧠 Smart Planner</h1>
+        <p>Break your task into simple action steps</p>
+      </div>
+
+      <span class="status">AI Active</span>
+    </div>
+
+    <div class="plan-grid">
+
+      <!-- LEFT -->
+      <div class="plan-card glass-card">
+        <h2>✨ Your Task Breakdown</h2>
+        <h3 class="task-title"></h3>
+
+        <div class="steps-container"></div>
+
+        <!-- <div class="step-item">✅ Understand the task goal</div>
+        <div class="step-item">📚 Collect resources</div>
+        <div class="step-item">✍️ Start first small step</div>
+        <div class="step-item">⏱ Work in 5-min sprint</div> -->
+
+        <button class="start-btn" onclick="startFirstStep()">Start First Step</button>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="plan-card glass-card">
+        <h2>⚡ AI Suggestions</h2>
+
+        <div class="ai-suggestions"></div>
+
+        <!-- <div class="step-item">🔹 Break large tasks</div>
+        <div class="step-item">🔹 Don’t overplan</div>
+        <div class="step-item">🔹 Focus on progress</div>
+        <div class="step-item">🔹 Use timer</div> -->
+
+        <button class="start-btn" onclick="regeneratePlan()">Regenerate Plan</button>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>
+<div id="outputTask" class="step-item"></div>
+<script src="script.js"></script>
+
+</body>
+</html>
